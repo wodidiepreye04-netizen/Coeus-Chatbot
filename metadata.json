@@ -1,0 +1,7 @@
+{
+  "name": "Copy of COEUS - AI Emotional Support",
+  "description": "A calm, Level 1 AI emotional support companion designed for teens and young adults, prioritizing safety and empathy.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
